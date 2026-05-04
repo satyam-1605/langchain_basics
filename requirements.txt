@@ -1,0 +1,7 @@
+langchain
+langchain_community
+langgraph
+langserve[all]
+python-dotenv
+langchain-google-genai
+langchain-tavily
